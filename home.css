@@ -77,6 +77,20 @@ header a:hover {
     opacity: 0.8;
 }
 
+#leaf-black {
+    width: 15rem;
+    position: absolute;
+    top: 25rem;
+    left: 53rem;
+}
+
+#sticker {
+    width: 15rem;
+    position: absolute;
+    top: 70rem;
+    left: 125rem;
+}
+
 .home-container {
     width: 75rem;
     margin: 40px auto;
@@ -115,8 +129,8 @@ header a:hover {
 }
 
 .home-img {
-    width: 25rem;
-    height: 22rem;
+    width: 30rem;
+    height: 30rem;
     border-radius: 22.5px;
     object-fit: cover;
 }

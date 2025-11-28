@@ -87,7 +87,7 @@ input::placeholder {
     color: #ffd4d4;
 }
 
-.bt {
+.button {
     display: block;
     width: 140px;
     margin: 15px auto 0;
@@ -101,7 +101,7 @@ input::placeholder {
     font-weight: bold;
 }
 
-.bt:hover {
+.button:hover {
     background: rgba(255, 30, 40, 0.9);
 }
 
